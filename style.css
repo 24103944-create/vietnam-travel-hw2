@@ -46,3 +46,15 @@ nav {
 nav img {
     width: 10%;
 }
+/* Tạo bố cục Flexbox */
+.flex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+/* Định dạng hình ảnh trong Flexbox */
+.flex img {
+    width: 30%;
+    margin: 10px;
+}
