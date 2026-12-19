@@ -23,3 +23,13 @@ footer {
     padding: 20px;
     text-align: center;
 }
+/* Định dạng thanh điều hướng */
+nav {
+    display: inline-block;
+    width: 80%;
+}
+
+/* Chỉ định dạng hình ảnh bên trong nav */
+nav img {
+    width: 10%;
+}
