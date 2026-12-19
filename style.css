@@ -1,0 +1,25 @@
+/* Định dạng chung cho toàn bộ trang */
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #F5F9FC;
+}
+
+/* Định dạng tiêu đề chính */
+h1, h2 {
+    color: #006699;
+}
+
+/* Định dạng phần đầu trang */
+header {
+    background-color: #D9EAF7;
+    padding: 25px;
+    text-align: center;
+}
+
+/* Định dạng phần cuối trang */
+footer {
+    background-color: #D9EAF7;
+    padding: 20px;
+    text-align: center;
+}
