@@ -28,6 +28,19 @@ nav {
     display: inline-block;
     width: 80%;
 }
+/* Bố cục Grid hai cột */
+.grid {
+    display: grid;
+    grid-template-columns: 40% 40%;
+    justify-content: space-around;
+    align-items: start;
+    row-gap: 20px;
+}
+
+/* Hình ảnh bên trong Grid */
+.grid img {
+    width: 100%;
+}
 
 /* Chỉ định dạng hình ảnh bên trong nav */
 nav img {
